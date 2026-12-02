@@ -1,0 +1,19 @@
+# ---- 本地工具/临时目录（DSH 下载的便携 Git 等）----
+.dsh-tmp/
+
+# ---- 操作系统 ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- 日志与临时文件 ----
+*.log
+*.tmp
